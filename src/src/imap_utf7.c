@@ -176,7 +176,7 @@ while (slen > 0)
       return NULL;
       }
 
-    if (outptr > outbuf + sizeof(outbuf) - 3)
+    if (outptr > outbuf + sizeof(outbuf) - 4)
       {
       yield = string_catn(yield, outbuf, outptr - outbuf);
       outptr = outbuf;
